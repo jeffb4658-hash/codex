@@ -1,4 +1,4 @@
-# Config
+# Confcodex-rs/config.mdig
 
 Codex supports several mechanisms for setting config values:
 
